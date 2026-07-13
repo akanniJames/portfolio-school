@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tekunle Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <div class="logo">Teckunle Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="academy.html">Academic Success</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact">
+            <div class="contact-container">
+                <!-- Left Side: Contact Information -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>We would love to hear from you. Please reach out through any of our channels below.</p>
+                
+                    <div class="info-group">
+                        <h3>🏢 Head Office</h3>
+                        <p><strong>NEXGEN TECH INSTITUTE</strong></p>
+                        <p>123 Innovation Way, Tech District</p>
+                        <p>Ojuelegba, Lagos, Nigeria</p>
+                    </div>
+
+                    <div class="info-group">
+                        <h3>📞 Phone & Email</h3>
+                        <p><strong>General:</strong> <a href="tel:+2347084800342">+2347084800342</a></p>
+                        <p><strong>Support:</strong> <a href="tel:+2347084800342">+2347084800342</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:contact.nexgen.tech@gmail.com">contact.nexgen.tech@gmail.com</a></p>
+                    </div>
+
+                    <div class="info-group">
+                        <h3>⏰ School Hours</h3>
+                        <p>Monday – Friday: 9:00 AM – 6:00 PM (WAT)</p>
+                        <p>Saturday: 10:00 AM – 2:00 PM (WAT)</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+                </div>
+
+                <!-- Right Side: Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <form action="thankyou.html" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Akanni James" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="james@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+234**********" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>Select a topic</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Customer Support</option>
+                                <option value="sales">Academic session</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+                        </div>
+
+                        <div class="disclaimer-group">
+                            <input type="checkbox" id="privacy-policy" name="privacy-policy" required>
+                            <label for="privacy-policy">
+                                I agree to the <a href="#">Privacy Policy</a>. By submitting this form, I consent to Nexgen Tech storing and processing my personal information to handle my inquiry.
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section>
+        <div class="footer-grid">
+            <!-- Important Links -->
+            <div class="footer-card">
+                <h3>Important Links</h3>
+                <ul>
+                    <li><a href="project.html">Checkout My Projects</a></li>
+                    <li><a href="academy.html">My academic background</a></li>
+                    <li><a href="contact.html">Contact Me</a></li>
+                    <li><a href="#">Back to Top</a></li>
+                </ul> 
+            </div>
+    </section>
+       <footer>
+            <!-- Social Media Links -->
+            <div class="footer-card">
+                <h3>Follow Me @</h3>
+                <ul class="nav-menu">
+                    <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">teckunle@facebook.com</a></li>
+                    <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">teckunle@x.com</a></li>
+                    <li><a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">teckunle@tiktok.com</a></li>
+                    <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">teckunle@instagram.com</a></li>
+                </ul>
+            </div>
+        </div> 
+        
+        <p style="text-align: center; font-weight: bold;">&copy; 2026 Teckunle. All rights reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
